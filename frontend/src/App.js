@@ -7,7 +7,7 @@ import Input from './components/Input';
 import Button from './components/Button';
 import { List, ListItem, DeleteButton } from './components/DonationList';
 
-const baseURL = 'http://localhost:5000';
+const baseURL = 'https://web-tech-ex10.vercel.app';
 
 function App() {
   const [donations, setDonations] = useState([]);
